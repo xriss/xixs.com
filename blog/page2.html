@@ -44,6 +44,28 @@ BabylonViewer.InitTags('babylon');
 <div class="blog_list_wrap">
 	
 
+<div class="bloglink" href="../blog/micro-2024/2024-01-06-151605.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
+ <div class="bloglink-date">2024-01-06<div class="bloglink-time">15:16:05</div></div>
+ <div class="blogbody"><p>I&#39;ve converted my arss from cjs to esm, this commit 
+<a href="https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a">https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a</a> 
+might be useful to look at if you want to do the same.</p>
+<p>It&#39;s mostly annoying, one thing that is a bit of a gotcha is when 
+switching your package type to module its easiest to rename your 
+webpack.config.js to webpack.config.cjs otherwise trying to get webpack 
+working is a nightmare.</p>
+<p>I&#39;m going to go through all my JS code and switch to esm as its nice to 
+have code that will run in browsers rather than just node. This is 
+however a scary one way act, where we must change applications first 
+and libraries last else we will break the applications.</p>
+<p>It&#39;s a real shame node hasn&#39;t make this almost transparent ( async 
+everywhere and just make require work ) but I guess all of the web pack 
+and minimize shenanigans people do with JS is just far too brittle.</p>
+</div>
+</div>
+
+
+
+
 <div class="bloglink" href="../blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
  <div class="bloglink-date">2023-12-30<div class="bloglink-time">00:00:00</div></div>
  <div class="blogbody"><h2 id="title">How to bring XMAS spirit to home automation.</h2>
@@ -286,15 +308,6 @@ will bring holiday joy to your household and possibly neighborhood.</p>
 <div class="bloglink" href="../blog/micro-2023/2023-09-05-135625.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
  <div class="bloglink-date">2023-09-05<div class="bloglink-time">13:56:25</div></div>
  <div class="blogbody"><p>You tube reinvents Academia... <a href="https://twitter.com/docky/status/1698967692340863430">https://twitter.com/docky/status/1698967692340863430</a></p>
-</div>
-</div>
-
-
-
-
-<div class="bloglink" href="../blog/micro-2023/2023-08-22-125113.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
- <div class="bloglink-date">2023-08-22<div class="bloglink-time">12:51:13</div></div>
- <div class="blogbody"><p><a href="https://twitter.com/thomasforth/status/1693898662483485022">https://twitter.com/thomasforth/status/1693898662483485022</a> @thomasforth <a href="http://WuChess.com">http://WuChess.com</a> is the worlds first online chess and Hip-Hop community. You can create and share profiles with your friends and triumph over enemies on the 64 squares. Not just against people in your neighborhood but from all over the world.</p>
 </div>
 </div>
 

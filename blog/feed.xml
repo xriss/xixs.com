@@ -2,11 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>XIXs Blog</title>
   <id>https://xixs.com/blog/feed.xml</id>
-  <updated>2026-11-25T16:17:02.000Z</updated>
+  <updated>2026-11-29T23:51:11.000Z</updated>
   <link rel="self" type="application/atom+xml" href="https://xixs.com/blog/feed.xml"/>
   <link rel="alternate" type="application/json" href="https://xixs.com/blog/feed.json"/>
   <link rel="alternate" type="text/html" href="https://xixs.com/"/>
   <generator uri="https://github.com/bcomnes/jsonfeed-to-atom#readme" version="1.2.5">jsonfeed-to-atom</generator>
+  <entry>
+    <id>https://xixs.com/blog/micro-2026/2026-11-29-235111.html</id>
+    <title/>
+    <updated>2026-11-29T23:51:11.000Z</updated>
+    <published>2026-11-29T23:51:11.000Z</published>
+    <content type="html"><![CDATA[
+<div class="bloglink" href="https://xixs.com/blog/micro-2026/2026-11-29-235111.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
+ <div class="bloglink-date">2026-11-29<div class="bloglink-time">23:51:11</div></div>
+ <div class="blogbody"><p>Upgraded the internal spellchecker of swed to use wiktionary as a data source
+and include synonyms and antonyms this is a bit more complicated as we need to
+produce groups of words containing similar meanings and a complimentary group
+containing reverse meanings.</p>
+<p>One of the hard problems in code is naming things and I often end up looking at
+synonyms to try and pick words for multiple structures that are almost the same
+but need unique names, Often we need a pair of words with inverse meaning so
+antonyms are also important.</p>
+<p>The input wiktionary data is available in json and around 25gig, So it takes a
+little while to yank out useful information but it is manageable. The data has
+synonym lists per meaning of a word which is a perfectly good starting point.</p>
+<p>In theory if a word has another word listed as a synonym then the first should
+also be a synonym for the second word so rather than key a list of synonyms on
+a word we can treat it more as a word cloud with no master key. This also works
+with antonyms getting grouped in with the synonyms as an anti-group.</p>
+<p>These word clouds then get merged if 50% of the words in one are in another. I
+figure this implies that they have similar meanings. Since we start with
+separate clouds for words with multiple meanings then it even automatically
+manages that problem.</p>
+<p>However it creates a kevin bacon issue, where every thing globs into one giant
+word cloud that most words get added to due to recursive snowballing. A big
+cloud just pulls in more words until it eats almost everything.</p>
+<p>Large synonym lists are actually not very useful, so I figure we just don&#39;t do
+large lists. Just limit how clouds merge to simply stop merging as they hit a
+limit. The worst case is we might get multiple word clouds with the same sort
+of meaning.</p>
+<p>Behold a file of synonyms and antonyms, one word cloud per line and a ! prefix
+to a word means it is the opposite of the other words. Reasonably compact and I
+can use it just by doing a dumb search for the base word then parsing the
+entire line it was found in. Simple and quick.</p>
+<p><a href="https://github.com/xriss/engrish/blob/main/wiktionary/nyms.tsv">https://github.com/xriss/engrish/blob/main/wiktionary/nyms.tsv</a></p>
+<p>Note that this only contains words that can also be found in words.tsv , IE the
+more popular english words as listed in </p>
+<p><a href="https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/English/Wikipedia_(2016)">https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/English/Wikipedia_(2016)</a>
+<br/>
+<br/></p>
+</div>
+</div>
+]]></content>
+    <link rel="alternate" href="https://xixs.com/blog/micro-2026/2026-11-29-235111.html"/>
+    <category term="micro"/>
+  </entry>
   <entry>
     <id>https://xixs.com/blog/micro-2026/2026-11-25-161702.html</id>
     <title/>
@@ -408,77 +458,5 @@ and minimize shenanigans people do with JS is just far too brittle.</p>
 ]]></content>
     <link rel="alternate" href="https://xixs.com/blog/micro-2024/2024-01-06-151605.html"/>
     <category term="micro"/>
-  </entry>
-  <entry>
-    <id>https://xixs.com/blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/</id>
-    <title>How to bring XMAS spirit to home automation.</title>
-    <updated>2023-12-30T00:00:00.000Z</updated>
-    <published>2023-12-30T00:00:00.000Z</published>
-    <author>
-      <name>kriss</name>
-    </author>
-    <content type="html"><![CDATA[
-<div class="bloglink" href="https://xixs.com/blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
- <div class="bloglink-date">2023-12-30<div class="bloglink-time">00:00:00</div></div>
- <div class="blogbody"><h2 id="title">How to bring XMAS spirit to home automation.</h2>
-<p>Do you enjoy shouting at your house to turn lights on and off?</p>
-<p>Do you wish this simple act of human machine bonding could be more fun 
-and or themed for the holidays?</p>
-<p>Then have I got the solution for you.</p>
-<p>First you need to get into the habit of turning lights on by shouting</p>
-<pre><code>ON *lightname*
-</code></pre>
-<p>into the darkness.</p>
-<p>This is one of the optimal ways to control lights with the ON command 
-coming before the name of the light. It is possible you are already 
-doing this, if not I advise practicing it for a few days.</p>
-<p>Once you have accepted this habit as normal the next step is to rename 
-all the lights in your home to the names of reindeer.</p>
-<p>Here is a list for reference with sugested location.</p>
-<ul>
-<li>Dasher<ul>
-<li>bathroom</li>
-</ul>
-</li>
-<li>Dancer<ul>
-<li>kitchen</li>
-</ul>
-</li>
-<li>Prancer<ul>
-<li>lounge</li>
-</ul>
-</li>
-<li>Vixen<ul>
-<li>bedroom</li>
-</ul>
-</li>
-<li>Comet<ul>
-<li>hall</li>
-</ul>
-</li>
-<li>Cupid<ul>
-<li>sofa</li>
-</ul>
-</li>
-<li>Donner<ul>
-<li>dining room</li>
-</ul>
-</li>
-<li>Blitzen<ul>
-<li>reading lamp</li>
-</ul>
-</li>
-<li>Rudolph<ul>
-<li>anywhere and everywhere<br/>
-<br/></li>
-</ul>
-</li>
-</ul>
-<p>There is no other step, by simply making these tiny festive changes you 
-will bring holiday joy to your household and possibly neighborhood.</p>
-</div>
-</div>
-]]></content>
-    <link rel="alternate" href="https://xixs.com/blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/"/>
   </entry>
 </feed>

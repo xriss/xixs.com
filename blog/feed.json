@@ -1,210 +1,208 @@
 {
- "feed_url": "https://xixs.com/blog/feed.json",
- "home_page_url": "https://xixs.com/",
- "items": [
+ "feed_url" : "https://xixs.com/blog/feed.json" ,
+ "home_page_url" : "https://xixs.com/" ,
+ "items" : [
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-25-161702.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-25<div class=\"bloglink-time\">16:17:02</div></div>\n <div class=\"blogbody\"><p>I see a lot of you are dealing with AI obsessed colleagues and are now \nhaving trouble navigating a reality where you are surrounded by morons.</p>\n<p>Allow me to give you a tip as I have many decades of experience in this \nfield.</p>\n<p>You are going to want to use mockery and vicious sarcasm to stay sane. \nDon&#39;t worry, most of them wont even notice, but it will make you feel \nbetter.</p>\n</div>\n</div>\n",
-   "date_published": "2026-11-25T16:17:02.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-11-25-161702.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-29-235111.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-29<div class=\"bloglink-time\">23:51:11</div></div>\n <div class=\"blogbody\"><p>Upgraded the internal spellchecker of swed to use wiktionary as a data source\nand include synonyms and antonyms this is a bit more complicated as we need to\nproduce groups of words containing similar meanings and a complimentary group\ncontaining reverse meanings.</p>\n<p>One of the hard problems in code is naming things and I often end up looking at\nsynonyms to try and pick words for multiple structures that are almost the same\nbut need unique names, Often we need a pair of words with inverse meaning so\nantonyms are also important.</p>\n<p>The input wiktionary data is available in json and around 25gig, So it takes a\nlittle while to yank out useful information but it is manageable. The data has\nsynonym lists per meaning of a word which is a perfectly good starting point.</p>\n<p>In theory if a word has another word listed as a synonym then the first should\nalso be a synonym for the second word so rather than key a list of synonyms on\na word we can treat it more as a word cloud with no master key. This also works\nwith antonyms getting grouped in with the synonyms as an anti-group.</p>\n<p>These word clouds then get merged if 50% of the words in one are in another. I\nfigure this implies that they have similar meanings. Since we start with\nseparate clouds for words with multiple meanings then it even automatically\nmanages that problem.</p>\n<p>However it creates a kevin bacon issue, where every thing globs into one giant\nword cloud that most words get added to due to recursive snowballing. A big\ncloud just pulls in more words until it eats almost everything.</p>\n<p>Large synonym lists are actually not very useful, so I figure we just don&#39;t do\nlarge lists. Just limit how clouds merge to simply stop merging as they hit a\nlimit. The worst case is we might get multiple word clouds with the same sort\nof meaning.</p>\n<p>Behold a file of synonyms and antonyms, one word cloud per line and a ! prefix\nto a word means it is the opposite of the other words. Reasonably compact and I\ncan use it just by doing a dumb search for the base word then parsing the\nentire line it was found in. Simple and quick.</p>\n<p><a href=\"https://github.com/xriss/engrish/blob/main/wiktionary/nyms.tsv\">https://github.com/xriss/engrish/blob/main/wiktionary/nyms.tsv</a></p>\n<p>Note that this only contains words that can also be found in words.tsv , IE the\nmore popular english words as listed in </p>\n<p><a href=\"https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/English/Wikipedia_(2016)\">https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/English/Wikipedia_(2016)</a>\n<br/>\n<br/></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-11-29T23:51:11.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-11-29-235111.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-11-25-161702.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-11-29-235111.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-18-183012.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-18<div class=\"bloglink-time\">18:30:12</div></div>\n <div class=\"blogbody\"><p>New test, wasm build of an old android game, it works in browser on my \nphone :) but will be very dependent on browser as wasm is a bit of a \nmoving target.</p>\n<p>A Galaga sort of game, works best with finger on the screen, or mouse \nbut keys or pad are an option. Insta die or one chance downgrade if you \nhave a power up. So the power ups kinda work as lives if you can juggle \nthem to keep them on screen for when you need them.</p>\n<p>Build up on itch, <a href=\"https://wetgenes.itch.io/gthang\">https://wetgenes.itch.io/gthang</a></p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-11-18-183012.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2026-11-18T18:30:12.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-11-18-183012.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-25-161702.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-25<div class=\"bloglink-time\">16:17:02</div></div>\n <div class=\"blogbody\"><p>I see a lot of you are dealing with AI obsessed colleagues and are now \nhaving trouble navigating a reality where you are surrounded by morons.</p>\n<p>Allow me to give you a tip as I have many decades of experience in this \nfield.</p>\n<p>You are going to want to use mockery and vicious sarcasm to stay sane. \nDon&#39;t worry, most of them wont even notice, but it will make you feel \nbetter.</p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-11-25T16:17:02.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-11-25-161702.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-11-18-183012.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-11-25-161702.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-10-062025.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-10<div class=\"bloglink-time\">06:20:25</div></div>\n <div class=\"blogbody\"><p>Another rebuild of my little bubble bobble rip off, lets see if \neverything still works despite my attempts to break it all.</p>\n<p><a href=\"https://wetgenes.itch.io/poo-pee-pan-dah\">https://wetgenes.itch.io/poo-pee-pan-dah</a></p>\n<p>Mostly engine rejigling, decided the synth engine needed some work \nbefore adding sounds.</p>\n<p>Note the browser version is also running slightly slower than it could \nbe since it is running under the text editor, hit escape to swap between \ngame and code.\n<br/>\n<br/></p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-11-10-062025.png\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2026-11-10T06:20:25.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-11-10-062025.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-18-183012.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-18<div class=\"bloglink-time\">18:30:12</div></div>\n <div class=\"blogbody\"><p>New test, wasm build of an old android game, it works in browser on my \nphone :) but will be very dependent on browser as wasm is a bit of a \nmoving target.</p>\n<p>A Galaga sort of game, works best with finger on the screen, or mouse \nbut keys or pad are an option. Insta die or one chance downgrade if you \nhave a power up. So the power ups kinda work as lives if you can juggle \nthem to keep them on screen for when you need them.</p>\n<p>Build up on itch, <a href=\"https://wetgenes.itch.io/gthang\">https://wetgenes.itch.io/gthang</a></p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-11-18-183012.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-11-18T18:30:12.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-11-18-183012.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-11-10-062025.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-11-18-183012.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-07-023523.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-07<div class=\"bloglink-time\">02:35:23</div></div>\n <div class=\"blogbody\"><p>People casually say things like &quot;The New Avengers movie is worth \nwatching.&quot; Without understanding that it takes my brain a few moments \nof confused joy before I realize that they are not, in fact, talking \nabout a &quot;The New Avengers&quot; movie that has hitherto escaped my notice.</p>\n<p>Knowing this it should not surprise you that my expectation for a John \nWick prequel cartoon, is the story of Ted, getting sent to a military \nacademy, in Alaska.</p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-11-07-023523.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2026-11-07T02:35:23.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-11-07-023523.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-10-062025.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-10<div class=\"bloglink-time\">06:20:25</div></div>\n <div class=\"blogbody\"><p>Another rebuild of my little bubble bobble rip off, lets see if \neverything still works despite my attempts to break it all.</p>\n<p><a href=\"https://wetgenes.itch.io/poo-pee-pan-dah\">https://wetgenes.itch.io/poo-pee-pan-dah</a></p>\n<p>Mostly engine rejigling, decided the synth engine needed some work \nbefore adding sounds.</p>\n<p>Note the browser version is also running slightly slower than it could \nbe since it is running under the text editor, hit escape to swap between \ngame and code.\n<br/>\n<br/></p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-11-10-062025.png\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-11-10T06:20:25.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-11-10-062025.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-11-07-023523.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-11-10-062025.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-29-232924.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-29<div class=\"bloglink-time\">23:29:24</div></div>\n <div class=\"blogbody\"><p>Some time ago my tendency to buy random things from shops lead me to \ngrape molasses and tahini (packaged together and I googled WTF I \nwas &#39;sposed to do with them later)</p>\n<p>Mix some together and you have a peanut butter and jam situation \nalthough a tad less viscus and considered a bread dip.</p>\n<p>After some experimentation I ended up with what I believe the culinary \nworld calls a fusion. Hot toasted white bread well buttered then cut \ninto soldiers and a bowl of the substance, for dipping.</p>\n<p>So anyway, turns out Americans are not even the best at PB&amp;J.</p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-10-29-232924.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2026-10-29T23:29:24.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-29-232924.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-11-07-023523.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-11-07<div class=\"bloglink-time\">02:35:23</div></div>\n <div class=\"blogbody\"><p>People casually say things like &quot;The New Avengers movie is worth \nwatching.&quot; Without understanding that it takes my brain a few moments \nof confused joy before I realize that they are not, in fact, talking \nabout a &quot;The New Avengers&quot; movie that has hitherto escaped my notice.</p>\n<p>Knowing this it should not surprise you that my expectation for a John \nWick prequel cartoon, is the story of Ted, getting sent to a military \nacademy, in Alaska.</p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-11-07-023523.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-11-07T02:35:23.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-11-07-023523.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-29-232924.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-11-07-023523.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-28-145440.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-28<div class=\"bloglink-time\">14:54:40</div></div>\n <div class=\"blogbody\"><p>Note to self:</p>\n<p>Make factory game based on this book.</p>\n<p><a href=\"https://www.gutenberg.org/cache/epub/56703/pg56703-images.html\">https://www.gutenberg.org/cache/epub/56703/pg56703-images.html</a></p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-10-28-145440.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2026-10-28T14:54:40.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-28-145440.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-29-232924.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-29<div class=\"bloglink-time\">23:29:24</div></div>\n <div class=\"blogbody\"><p>Some time ago my tendency to buy random things from shops lead me to \ngrape molasses and tahini (packaged together and I googled WTF I \nwas &#39;sposed to do with them later)</p>\n<p>Mix some together and you have a peanut butter and jam situation \nalthough a tad less viscus and considered a bread dip.</p>\n<p>After some experimentation I ended up with what I believe the culinary \nworld calls a fusion. Hot toasted white bread well buttered then cut \ninto soldiers and a bowl of the substance, for dipping.</p>\n<p>So anyway, turns out Americans are not even the best at PB&amp;J.</p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-10-29-232924.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-29T23:29:24.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-29-232924.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-28-145440.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-29-232924.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-21-131333.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-21<div class=\"bloglink-time\">13:13:33</div></div>\n <div class=\"blogbody\"><p>Fun fact.</p>\n<p>We now have all the technology to fully create a working talkie toaster.</p>\n<p><a href=\"https://www.youtube.com/watch?v=6HqGSioLCOQ\">https://www.youtube.com/watch?v=6HqGSioLCOQ</a></p>\n<p>Not a fake prop, a 1:1 working toaster with a bread obsession that can \nconverse with you and will always steer the conversation towards toast.</p>\n<p>No buttons obviously, just the death trap that is speech to toast \nactivation.</p>\n<p>In this case hallucinations and misunderstanding the context is not \nonly acceptable but also part of the design spec.</p>\n<p>Some attempts exist but it is all a bit half arsed script kiddie. Not \neven a proper voice clone.</p>\n<p>All I need is some funding.</p>\n</div>\n</div>\n",
-   "date_published": "2026-10-21T13:13:33.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-21-131333.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-28-145440.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-28<div class=\"bloglink-time\">14:54:40</div></div>\n <div class=\"blogbody\"><p>Note to self:</p>\n<p>Make factory game based on this book.</p>\n<p><a href=\"https://www.gutenberg.org/cache/epub/56703/pg56703-images.html\">https://www.gutenberg.org/cache/epub/56703/pg56703-images.html</a></p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-10-28-145440.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-28T14:54:40.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-28-145440.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-21-131333.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-28-145440.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-20-215224.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-20<div class=\"bloglink-time\">21:52:24</div></div>\n <div class=\"blogbody\"><p>Ecstatica is an interesting one, yeah its old but it shows how a custom \nrenderer can produce an art style that still works even though \ntechnology advances.</p>\n<p><a href=\"https://www.youtube.com/watch?v=gl4GpXFDh3s\">https://www.youtube.com/watch?v=gl4GpXFDh3s</a></p>\n<p>I mean, I would say we have enough oomph to do real time metaballs now \nand y&#39;know, you could upgrade the characters into the metaballs they \nalways wanted to be.</p>\n<p>Maybe even sdfs and a marching renderer and you get shadows+reflections \nfor almost free.</p>\n<p>Or maybe that would break it, anyway it is a style that still \nworks today.</p>\n<p>Oh yeah and the game is nice and weird survival horror &quot;Alone in the \nDark&quot; adventure sort of thing.</p>\n<p>Demo now on steam...</p>\n<p><a href=\"https://store.steampowered.com/app/4834840/Ecstatica/\">https://store.steampowered.com/app/4834840/Ecstatica/</a>\n<br/>\n<br/></p>\n</div>\n</div>\n",
-   "date_published": "2026-10-20T21:52:24.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-20-215224.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-21-131333.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-21<div class=\"bloglink-time\">13:13:33</div></div>\n <div class=\"blogbody\"><p>Fun fact.</p>\n<p>We now have all the technology to fully create a working talkie toaster.</p>\n<p><a href=\"https://www.youtube.com/watch?v=6HqGSioLCOQ\">https://www.youtube.com/watch?v=6HqGSioLCOQ</a></p>\n<p>Not a fake prop, a 1:1 working toaster with a bread obsession that can \nconverse with you and will always steer the conversation towards toast.</p>\n<p>No buttons obviously, just the death trap that is speech to toast \nactivation.</p>\n<p>In this case hallucinations and misunderstanding the context is not \nonly acceptable but also part of the design spec.</p>\n<p>Some attempts exist but it is all a bit half arsed script kiddie. Not \neven a proper voice clone.</p>\n<p>All I need is some funding.</p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-21T13:13:33.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-21-131333.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-20-215224.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-21-131333.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-20-002535.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-20<div class=\"bloglink-time\">00:25:35</div></div>\n <div class=\"blogbody\"><p>I am &quot;The Audience&quot; for animated music videos.</p>\n<p>Mostly since I feel that asking anyone to animate anything for longer \nthan about 3 minutes counts as cruel and unusual punishment.</p>\n<p>So, I wish to inform you that a new wobble vid just dropped.</p>\n<p><a href=\"https://www.youtube.com/watch?v=FFNNtsNV-Jo\">https://www.youtube.com/watch?v=FFNNtsNV-Jo</a></p>\n</div>\n</div>\n",
-   "date_published": "2026-10-20T00:25:35.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-20-002535.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-20-215224.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-20<div class=\"bloglink-time\">21:52:24</div></div>\n <div class=\"blogbody\"><p>Ecstatica is an interesting one, yeah its old but it shows how a custom \nrenderer can produce an art style that still works even though \ntechnology advances.</p>\n<p><a href=\"https://www.youtube.com/watch?v=gl4GpXFDh3s\">https://www.youtube.com/watch?v=gl4GpXFDh3s</a></p>\n<p>I mean, I would say we have enough oomph to do real time metaballs now \nand y&#39;know, you could upgrade the characters into the metaballs they \nalways wanted to be.</p>\n<p>Maybe even sdfs and a marching renderer and you get shadows+reflections \nfor almost free.</p>\n<p>Or maybe that would break it, anyway it is a style that still \nworks today.</p>\n<p>Oh yeah and the game is nice and weird survival horror &quot;Alone in the \nDark&quot; adventure sort of thing.</p>\n<p>Demo now on steam...</p>\n<p><a href=\"https://store.steampowered.com/app/4834840/Ecstatica/\">https://store.steampowered.com/app/4834840/Ecstatica/</a>\n<br/>\n<br/></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-20T21:52:24.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-20-215224.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-20-002535.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-20-215224.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-17-010136.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-17<div class=\"bloglink-time\">01:01:36</div></div>\n <div class=\"blogbody\"><p>The year is 2026 and I have redesigned the CSS for ye olde personal \nwebsite.</p>\n<p><a href=\"https://XIXs.com/\">https://XIXs.com/</a></p>\n<p>Naturally this website predates phones so this is the first time it has \nbeen designed for five inches of portrait on hand held devices.</p>\n<p>Or maybe I am so old that my eyesight requires huge fonts.</p>\n<p>Not sure which.</p>\n</div>\n</div>\n",
-   "date_published": "2026-10-17T01:01:36.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-17-010136.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-20-002535.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-20<div class=\"bloglink-time\">00:25:35</div></div>\n <div class=\"blogbody\"><p>I am &quot;The Audience&quot; for animated music videos.</p>\n<p>Mostly since I feel that asking anyone to animate anything for longer \nthan about 3 minutes counts as cruel and unusual punishment.</p>\n<p>So, I wish to inform you that a new wobble vid just dropped.</p>\n<p><a href=\"https://www.youtube.com/watch?v=FFNNtsNV-Jo\">https://www.youtube.com/watch?v=FFNNtsNV-Jo</a></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-20T00:25:35.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-20-002535.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-17-010136.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-20-002535.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-13-115808.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-13<div class=\"bloglink-time\">11:58:08</div></div>\n <div class=\"blogbody\"><p>New Swanky Paint 26 up on the steams, all the engine code has changed \nand a text/fun64 editor has been added with the ability to run fun64 \ncode and edit the graphics.</p>\n<p><a href=\"https://store.steampowered.com/app/432030/Swanky_Paint/\">https://store.steampowered.com/app/432030/Swanky_Paint/</a></p>\n<p>But forget all of that, this is mostly just a please for the love of \n&quot;BoB&quot; do not crash release and once I&#39;m sure about that then we can \nlook at tighter fun64 integration.</p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-10-13-115808.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2026-10-13T11:58:08.000Z",
-   "id": "https://xixs.com/blog/micro-2026/2026-10-13-115808.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-17-010136.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-17<div class=\"bloglink-time\">01:01:36</div></div>\n <div class=\"blogbody\"><p>The year is 2026 and I have redesigned the CSS for ye olde personal \nwebsite.</p>\n<p><a href=\"https://XIXs.com/\">https://XIXs.com/</a></p>\n<p>Naturally this website predates phones so this is the first time it has \nbeen designed for five inches of portrait on hand held devices.</p>\n<p>Or maybe I am so old that my eyesight requires huge fonts.</p>\n<p>Not sure which.</p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-17T01:01:36.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-17-010136.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2026/2026-10-13-115808.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-17-010136.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-24-011131.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-24<div class=\"bloglink-time\">01:11:31</div></div>\n <div class=\"blogbody\"><p>Vault Dweller?</p>\n<p><img src=\"https://xixs.com/blog/micro-2024/2024-04-24-011131.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2024-04-24T01:11:31.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-04-24-011131.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2026/2026-10-13-115808.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2026-10-13<div class=\"bloglink-time\">11:58:08</div></div>\n <div class=\"blogbody\"><p>New Swanky Paint 26 up on the steams, all the engine code has changed \nand a text/fun64 editor has been added with the ability to run fun64 \ncode and edit the graphics.</p>\n<p><a href=\"https://store.steampowered.com/app/432030/Swanky_Paint/\">https://store.steampowered.com/app/432030/Swanky_Paint/</a></p>\n<p>But forget all of that, this is mostly just a please for the love of \n&quot;BoB&quot; do not crash release and once I&#39;m sure about that then we can \nlook at tighter fun64 integration.</p>\n<p><img src=\"https://xixs.com/blog/micro-2026/2026-10-13-115808.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2026-10-13T11:58:08.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2026/2026-10-13-115808.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-04-24-011131.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2026/2026-10-13-115808.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-24-010317.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-24<div class=\"bloglink-time\">01:03:17</div></div>\n <div class=\"blogbody\"><p>Lost one star because the inventory was not titled &#39;What Has It Got in Its Pocketses?&#39; <a href=\"https://www.youtube.com/embed/8VA0uGtHqQI\">https://www.youtube.com/embed/8VA0uGtHqQI</a></p>\n</div>\n</div>\n",
-   "date_published": "2024-04-24T01:03:17.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-04-24-010317.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-24-011131.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-24<div class=\"bloglink-time\">01:11:31</div></div>\n <div class=\"blogbody\"><p>Vault Dweller?</p>\n<p><img src=\"https://xixs.com/blog/micro-2024/2024-04-24-011131.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-04-24T01:11:31.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-04-24-011131.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-04-24-010317.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-04-24-011131.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-18-153601.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-18<div class=\"bloglink-time\">15:36:01</div></div>\n <div class=\"blogbody\"><p>Importing text files the same way in node (commandline) or webpack \n(browser) code should be possible but its all a bit confusing with the \nnew ES module system so I had to put my thinking cap on and read through \n<a href=\"https://nodejs.org/api/module.html#loadurl-context-nextload\">https://nodejs.org/api/module.html#loadurl-context-nextload</a> to work out \nhow exactly to do it.</p>\n<p>Seems you need a couple of files to preload the module hooks, one to be \nimported on the command line so it gets run before anything else tries \nto import anything and then another one to contain the actual module \nhooks. I tried using one file, which kinda works but ends up registers \nthe hooks twice which is not good.</p>\n<p>I&#39;ve also synced the pattern test with the one used by raw-loader in \nwebpack.config.cjs so node and webpack should always consider the same \nfiles as text.</p>\n<p>All the new code is in this commit \n<a href=\"https://github.com/notshi/seance/commit/e7a541356449c2eb924c98e8f244e21ac46ca73a\">https://github.com/notshi/seance/commit/e7a541356449c2eb924c98e8f244e21ac46ca73a</a> \nand you can also see how the imports have replaced readfile hacks.</p>\n</div>\n</div>\n",
-   "date_published": "2024-04-18T15:36:01.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-04-18-153601.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-24-010317.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-24<div class=\"bloglink-time\">01:03:17</div></div>\n <div class=\"blogbody\"><p>Lost one star because the inventory was not titled &#39;What Has It Got in Its Pocketses?&#39; <a href=\"https://www.youtube.com/embed/8VA0uGtHqQI\">https://www.youtube.com/embed/8VA0uGtHqQI</a></p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-04-24T01:03:17.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-04-24-010317.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-04-18-153601.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-04-24-010317.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-02-172955.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-02<div class=\"bloglink-time\">17:29:55</div></div>\n <div class=\"blogbody\"><p>Proof that anyone bitching at you to speed up should always be told to fork right off <a href=\"https://research.swtch.com/xz-timeline\">https://research.swtch.com/xz-timeline</a></p>\n</div>\n</div>\n",
-   "date_published": "2024-04-02T17:29:55.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-04-02-172955.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-18-153601.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-18<div class=\"bloglink-time\">15:36:01</div></div>\n <div class=\"blogbody\"><p>Importing text files the same way in node (commandline) or webpack \n(browser) code should be possible but its all a bit confusing with the \nnew ES module system so I had to put my thinking cap on and read through \n<a href=\"https://nodejs.org/api/module.html#loadurl-context-nextload\">https://nodejs.org/api/module.html#loadurl-context-nextload</a> to work out \nhow exactly to do it.</p>\n<p>Seems you need a couple of files to preload the module hooks, one to be \nimported on the command line so it gets run before anything else tries \nto import anything and then another one to contain the actual module \nhooks. I tried using one file, which kinda works but ends up registers \nthe hooks twice which is not good.</p>\n<p>I&#39;ve also synced the pattern test with the one used by raw-loader in \nwebpack.config.cjs so node and webpack should always consider the same \nfiles as text.</p>\n<p>All the new code is in this commit \n<a href=\"https://github.com/notshi/seance/commit/e7a541356449c2eb924c98e8f244e21ac46ca73a\">https://github.com/notshi/seance/commit/e7a541356449c2eb924c98e8f244e21ac46ca73a</a> \nand you can also see how the imports have replaced readfile hacks.</p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-04-18T15:36:01.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-04-18-153601.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-04-02-172955.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-04-18-153601.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-03-19-145721.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-03-19<div class=\"bloglink-time\">14:57:21</div></div>\n <div class=\"blogbody\"><p>Finally, I can wreak my revenge on the machines, little will they appreciate the shoe being on the other foot. <a href=\"https://r-u-human.com/\">https://r-u-human.com/</a></p>\n</div>\n</div>\n",
-   "date_published": "2024-03-19T14:57:21.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-03-19-145721.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-04-02-172955.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-04-02<div class=\"bloglink-time\">17:29:55</div></div>\n <div class=\"blogbody\"><p>Proof that anyone bitching at you to speed up should always be told to fork right off <a href=\"https://research.swtch.com/xz-timeline\">https://research.swtch.com/xz-timeline</a></p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-04-02T17:29:55.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-04-02-172955.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-03-19-145721.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-04-02-172955.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-03-15-122054.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-03-15<div class=\"bloglink-time\">12:20:54</div></div>\n <div class=\"blogbody\"><p>Mmmmmmmm moldy <a href=\"https://newscenter.lbl.gov/2024/03/14/its-hearty-its-meaty-its-mold/\">https://newscenter.lbl.gov/2024/03/14/its-hearty-its-meaty-its-mold/</a> <a href=\"https://www.nature.com/articles/s41467-024-46314-8\">https://www.nature.com/articles/s41467-024-46314-8</a></p>\n<p><img src=\"https://xixs.com/blog/micro-2024/2024-03-15-122054.jpg\"></img></p>\n</div>\n</div>\n",
-   "date_published": "2024-03-15T12:20:54.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-03-15-122054.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-03-19-145721.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-03-19<div class=\"bloglink-time\">14:57:21</div></div>\n <div class=\"blogbody\"><p>Finally, I can wreak my revenge on the machines, little will they appreciate the shoe being on the other foot. <a href=\"https://r-u-human.com/\">https://r-u-human.com/</a></p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-03-19T14:57:21.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-03-19-145721.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-03-15-122054.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-03-19-145721.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-03-12-152147.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-03-12<div class=\"bloglink-time\">15:21:47</div></div>\n <div class=\"blogbody\"><p>I&#39;m one of the few people you&#39;ll meet who&#39;s written more books than they&#39;ve read. <a href=\"https://www.omaritani.com/blog/create-more-consume-less\">https://www.omaritani.com/blog/create-more-consume-less</a></p>\n</div>\n</div>\n",
-   "date_published": "2024-03-12T15:21:47.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-03-12-152147.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-03-15-122054.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-03-15<div class=\"bloglink-time\">12:20:54</div></div>\n <div class=\"blogbody\"><p>Mmmmmmmm moldy <a href=\"https://newscenter.lbl.gov/2024/03/14/its-hearty-its-meaty-its-mold/\">https://newscenter.lbl.gov/2024/03/14/its-hearty-its-meaty-its-mold/</a> <a href=\"https://www.nature.com/articles/s41467-024-46314-8\">https://www.nature.com/articles/s41467-024-46314-8</a></p>\n<p><img src=\"https://xixs.com/blog/micro-2024/2024-03-15-122054.jpg\"></img></p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-03-15T12:20:54.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-03-15-122054.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-03-12-152147.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-03-15-122054.html"
+  } ,
   {
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-01-06-151605.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-01-06<div class=\"bloglink-time\">15:16:05</div></div>\n <div class=\"blogbody\"><p>I&#39;ve converted my arss from cjs to esm, this commit \n<a href=\"https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a\">https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a</a> \nmight be useful to look at if you want to do the same.</p>\n<p>It&#39;s mostly annoying, one thing that is a bit of a gotcha is when \nswitching your package type to module its easiest to rename your \nwebpack.config.js to webpack.config.cjs otherwise trying to get webpack \nworking is a nightmare.</p>\n<p>I&#39;m going to go through all my JS code and switch to esm as its nice to \nhave code that will run in browsers rather than just node. This is \nhowever a scary one way act, where we must change applications first \nand libraries last else we will break the applications.</p>\n<p>It&#39;s a real shame node hasn&#39;t make this almost transparent ( async \neverywhere and just make require work ) but I guess all of the web pack \nand minimize shenanigans people do with JS is just far too brittle.</p>\n</div>\n</div>\n",
-   "date_published": "2024-01-06T15:16:05.000Z",
-   "id": "https://xixs.com/blog/micro-2024/2024-01-06-151605.html",
-   "tags": [
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-03-12-152147.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-03-12<div class=\"bloglink-time\">15:21:47</div></div>\n <div class=\"blogbody\"><p>I&#39;m one of the few people you&#39;ll meet who&#39;s written more books than they&#39;ve read. <a href=\"https://www.omaritani.com/blog/create-more-consume-less\">https://www.omaritani.com/blog/create-more-consume-less</a></p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-03-12T15:21:47.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-03-12-152147.html" ,
+   "tags" : [
     "micro"
-   ],
-   "title": "",
-   "url": "https://xixs.com/blog/micro-2024/2024-01-06-151605.html"
-  },
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-03-12-152147.html"
+  } ,
   {
-   "author": {
-    "name": "kriss"
-   },
-   "content_html": "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2023-12-30<div class=\"bloglink-time\">00:00:00</div></div>\n <div class=\"blogbody\"><h2 id=\"title\">How to bring XMAS spirit to home automation.</h2>\n<p>Do you enjoy shouting at your house to turn lights on and off?</p>\n<p>Do you wish this simple act of human machine bonding could be more fun \nand or themed for the holidays?</p>\n<p>Then have I got the solution for you.</p>\n<p>First you need to get into the habit of turning lights on by shouting</p>\n<pre><code>ON *lightname*\n</code></pre>\n<p>into the darkness.</p>\n<p>This is one of the optimal ways to control lights with the ON command \ncoming before the name of the light. It is possible you are already \ndoing this, if not I advise practicing it for a few days.</p>\n<p>Once you have accepted this habit as normal the next step is to rename \nall the lights in your home to the names of reindeer.</p>\n<p>Here is a list for reference with sugested location.</p>\n<ul>\n<li>Dasher<ul>\n<li>bathroom</li>\n</ul>\n</li>\n<li>Dancer<ul>\n<li>kitchen</li>\n</ul>\n</li>\n<li>Prancer<ul>\n<li>lounge</li>\n</ul>\n</li>\n<li>Vixen<ul>\n<li>bedroom</li>\n</ul>\n</li>\n<li>Comet<ul>\n<li>hall</li>\n</ul>\n</li>\n<li>Cupid<ul>\n<li>sofa</li>\n</ul>\n</li>\n<li>Donner<ul>\n<li>dining room</li>\n</ul>\n</li>\n<li>Blitzen<ul>\n<li>reading lamp</li>\n</ul>\n</li>\n<li>Rudolph<ul>\n<li>anywhere and everywhere<br/>\n<br/></li>\n</ul>\n</li>\n</ul>\n<p>There is no other step, by simply making these tiny festive changes you \nwill bring holiday joy to your household and possibly neighborhood.</p>\n</div>\n</div>\n",
-   "date_published": "2023-12-30T00:00:00.000Z",
-   "id": "https://xixs.com/blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/",
-   "tags": [
-   ],
-   "title": "How to bring XMAS spirit to home automation.",
-   "url": "https://xixs.com/blog/2023-12-30-how-to-bring-xmas-spirit-to-home-automation/"
+   "content_html" : "\n<div class=\"bloglink\" href=\"https://xixs.com/blog/micro-2024/2024-01-06-151605.html\" style=\"cursor: pointer;\" onclick=\"window.location.href=this.getAttribute('href')\">\n <div class=\"bloglink-date\">2024-01-06<div class=\"bloglink-time\">15:16:05</div></div>\n <div class=\"blogbody\"><p>I&#39;ve converted my arss from cjs to esm, this commit \n<a href=\"https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a\">https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a</a> \nmight be useful to look at if you want to do the same.</p>\n<p>It&#39;s mostly annoying, one thing that is a bit of a gotcha is when \nswitching your package type to module its easiest to rename your \nwebpack.config.js to webpack.config.cjs otherwise trying to get webpack \nworking is a nightmare.</p>\n<p>I&#39;m going to go through all my JS code and switch to esm as its nice to \nhave code that will run in browsers rather than just node. This is \nhowever a scary one way act, where we must change applications first \nand libraries last else we will break the applications.</p>\n<p>It&#39;s a real shame node hasn&#39;t make this almost transparent ( async \neverywhere and just make require work ) but I guess all of the web pack \nand minimize shenanigans people do with JS is just far too brittle.</p>\n</div>\n</div>\n" ,
+   "date_published" : "2024-01-06T15:16:05.000Z" ,
+   "id" : "https://xixs.com/blog/micro-2024/2024-01-06-151605.html" ,
+   "tags" : [
+    "micro"
+   ] ,
+   "title" : "" ,
+   "url" : "https://xixs.com/blog/micro-2024/2024-01-06-151605.html"
   }
- ],
- "title": "XIXs Blog",
- "version": "https://jsonfeed.org/version/1"
+ ] ,
+ "title" : "XIXs Blog" ,
+ "version" : "https://jsonfeed.org/version/1"
 }

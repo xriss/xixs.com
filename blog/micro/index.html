@@ -41,6 +41,50 @@ BabylonViewer.InitTags('babylon');
 <div class="blog_list_wrap">
 	
 
+<div class="bloglink" href="../../blog/micro-2026/2026-11-29-235111.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
+ <div class="bloglink-date">2026-11-29<div class="bloglink-time">23:51:11</div></div>
+ <div class="blogbody"><p>Upgraded the internal spellchecker of swed to use wiktionary as a data source
+and include synonyms and antonyms this is a bit more complicated as we need to
+produce groups of words containing similar meanings and a complimentary group
+containing reverse meanings.</p>
+<p>One of the hard problems in code is naming things and I often end up looking at
+synonyms to try and pick words for multiple structures that are almost the same
+but need unique names, Often we need a pair of words with inverse meaning so
+antonyms are also important.</p>
+<p>The input wiktionary data is available in json and around 25gig, So it takes a
+little while to yank out useful information but it is manageable. The data has
+synonym lists per meaning of a word which is a perfectly good starting point.</p>
+<p>In theory if a word has another word listed as a synonym then the first should
+also be a synonym for the second word so rather than key a list of synonyms on
+a word we can treat it more as a word cloud with no master key. This also works
+with antonyms getting grouped in with the synonyms as an anti-group.</p>
+<p>These word clouds then get merged if 50% of the words in one are in another. I
+figure this implies that they have similar meanings. Since we start with
+separate clouds for words with multiple meanings then it even automatically
+manages that problem.</p>
+<p>However it creates a kevin bacon issue, where every thing globs into one giant
+word cloud that most words get added to due to recursive snowballing. A big
+cloud just pulls in more words until it eats almost everything.</p>
+<p>Large synonym lists are actually not very useful, so I figure we just don&#39;t do
+large lists. Just limit how clouds merge to simply stop merging as they hit a
+limit. The worst case is we might get multiple word clouds with the same sort
+of meaning.</p>
+<p>Behold a file of synonyms and antonyms, one word cloud per line and a ! prefix
+to a word means it is the opposite of the other words. Reasonably compact and I
+can use it just by doing a dumb search for the base word then parsing the
+entire line it was found in. Simple and quick.</p>
+<p><a href="https://github.com/xriss/engrish/blob/main/wiktionary/nyms.tsv">https://github.com/xriss/engrish/blob/main/wiktionary/nyms.tsv</a></p>
+<p>Note that this only contains words that can also be found in words.tsv , IE the
+more popular english words as listed in </p>
+<p><a href="https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/English/Wikipedia_(2016)">https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/English/Wikipedia_(2016)</a>
+<br/>
+<br/></p>
+</div>
+</div>
+
+
+
+
 <div class="bloglink" href="../../blog/micro-2026/2026-11-25-161702.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
  <div class="bloglink-date">2026-11-25<div class="bloglink-time">16:17:02</div></div>
  <div class="blogbody"><p>I see a lot of you are dealing with AI obsessed colleagues and are now 
@@ -301,28 +345,6 @@ and you can also see how the imports have replaced readfile hacks.</p>
 <div class="bloglink" href="../../blog/micro-2024/2024-03-12-152147.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
  <div class="bloglink-date">2024-03-12<div class="bloglink-time">15:21:47</div></div>
  <div class="blogbody"><p>I&#39;m one of the few people you&#39;ll meet who&#39;s written more books than they&#39;ve read. <a href="https://www.omaritani.com/blog/create-more-consume-less">https://www.omaritani.com/blog/create-more-consume-less</a></p>
-</div>
-</div>
-
-
-
-
-<div class="bloglink" href="../../blog/micro-2024/2024-01-06-151605.html" style="cursor: pointer;" onclick="window.location.href=this.getAttribute('href')">
- <div class="bloglink-date">2024-01-06<div class="bloglink-time">15:16:05</div></div>
- <div class="blogbody"><p>I&#39;ve converted my arss from cjs to esm, this commit 
-<a href="https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a">https://github.com/xriss/arss/commit/044d4e39d28421fc584a0f73d8eda2abeddb8b4a</a> 
-might be useful to look at if you want to do the same.</p>
-<p>It&#39;s mostly annoying, one thing that is a bit of a gotcha is when 
-switching your package type to module its easiest to rename your 
-webpack.config.js to webpack.config.cjs otherwise trying to get webpack 
-working is a nightmare.</p>
-<p>I&#39;m going to go through all my JS code and switch to esm as its nice to 
-have code that will run in browsers rather than just node. This is 
-however a scary one way act, where we must change applications first 
-and libraries last else we will break the applications.</p>
-<p>It&#39;s a real shame node hasn&#39;t make this almost transparent ( async 
-everywhere and just make require work ) but I guess all of the web pack 
-and minimize shenanigans people do with JS is just far too brittle.</p>
 </div>
 </div>
 
